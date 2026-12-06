@@ -1,0 +1,31 @@
+html{
+	scroll-behavior: smooth;
+}
+
+body{
+	background-color: LavenderBlush;
+}
+
+.title{
+	font-size:34px;
+	align-items: center;
+	font-weight: bold;
+}
+
+.inner-page-links-div{
+	margin-top: 100px;
+	margin-bottom: 100px;
+	font-size: 26px;
+}
+
+.inner-page-links{
+	padding: 20px;
+}
+
+.paragraph{
+	font-size: 18px;
+}
+
+.work-link{
+	font-size: 30px;
+}
